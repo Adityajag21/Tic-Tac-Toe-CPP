@@ -1,0 +1,21 @@
+# Executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Visual Studio
+.vs/
+*.VC.db
+
+# VS Code
+.vscode/
+
+# Build folders
+build/
+Debug/
+Release/
+
+# OS files
+.DS_Store
+Thumbs.db
